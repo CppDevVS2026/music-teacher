@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Teacher — Leo Russo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Onboarding screen -->
+  <div id="onboarding" class="screen">
+    <div class="onboarding-card">
+      <h1>Meet Leo Russo</h1>
+      <p class="subtitle">Your personal music teacher. Pick any piece and Leo will teach you everything inside it.</p>
+
+      <label for="studentName">What's your name?</label>
+      <input id="studentName" type="text" placeholder="e.g. Alex" autocomplete="off" />
+
+      <label for="pieceTitle">What piece do you want to learn from?</label>
+      <input id="pieceTitle" type="text" placeholder="e.g. Mozart — Piano Sonata No. 16 in C major, K. 545" autocomplete="off" />
+
+      <button id="startBtn">Start Learning</button>
+      <p id="onboardingError" class="error"></p>
+    </div>
+  </div>
+
+  <!-- Main app screen -->
+  <div id="mainApp" class="screen hidden">
+    <aside id="sidebar">
+      <h2>Concept Map</h2>
+      <p id="pieceLabel" class="piece-label"></p>
+      <ul id="conceptList"></ul>
+    </aside>
+
+    <main id="chatArea">
+      <div id="chatMessages"></div>
+      <form id="chatForm">
+        <input id="chatInput" type="text" placeholder="Type your message..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
